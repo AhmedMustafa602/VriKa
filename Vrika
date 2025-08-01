@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VriKa - Career Readiness Platform</title>
+  <style>
+    body { background: #F9F9F9; font-family: 'Cairo', Arial, sans-serif; margin: 0; }
+    .navbar { background: #3A86FF; color: #fff; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    .navbar img { height: 48px; }
+    .navlinks a { color: #fff; margin: 0 1rem; text-decoration: none; font-weight: bold; transition: color 0.2s;}
+    .navlinks a:hover { color: #FFBE0B;}
+    .hero { background: linear-gradient(135deg,#3A86FF 85%,#FFBE0B 100%); color: #fff; text-align: center; padding: 4rem 2rem 3rem 2rem; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1.5rem;}
+    .hero button { background: #FFBE0B; color: #1E1E1E; border: none; padding: 1rem 2rem; font-size: 1.2rem; border-radius: 8px; cursor: pointer; transition: background 0.2s;}
+    .hero button:hover { background: #FFD941;}
+    .about, .programs, .footer { max-width: 900px; margin: 2rem auto; background: #fff; border-radius: 16px; padding: 2rem; box-shadow: 0 2px 6px #ddd; }
+    .about ul { list-style: none; padding: 0; }
+    .about li:before { content: '✔️ '; color:#3A86FF;}
+    .programs h2 { color: #3A86FF;}
+    .progs-grid { display: flex; flex-wrap: wrap; gap: 1.5rem;}
+    .prog-card { background: #F9F9F9; border-radius: 12px; padding: 1.5rem; flex: 1 1 240px; min-width: 240px; box-shadow: 0 1px 3px #eee;}
+    .prog-card h3 { color: #3A86FF; margin-top:0;}
+    .prog-card p { color: #444;}
+    .prog-card button { background: #FFBE0B; color: #1E1E1E; border: none; padding: 0.5rem 1rem; margin-top:1rem; border-radius: 8px; cursor: pointer;}
+    .footer { background: #1E1E1E; color: #fff; text-align: center; box-shadow:none;}
+    .socials span { margin: 0 0.5rem; color: #FFBE0B;}
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <!-- بدل مسار الصورة بالملف الأصلي للشعار لديك -->
+    <img src="logo.png" alt="VriKa Logo">
+    <div class="navlinks">
+      <a href="#">Home</a>
+      <a href="#">Programs</a>
+      <a href="#">Join Us</a>
+      <a href="#">Blog</a>
+    </div>
+  </div>
+  <div class="hero">
+    <h1>We help you shout Eureka when you find your career path!</h1>
+    <button>Join Our Next Program</button>
+  </div>
+  <div class="about">
+    <h2>About VriKa</h2>
+    <p>
+      VriKa is a career readiness platform that empowers students, graduates, and early professionals with practical training, soft skills, and real-world guidance to confidently step into their future.
+    </p>
+    <ul>
+      <li>Expert-designed programs</li>
+      <li>Local and online sessions</li>
+      <li>Community-driven support</li>
+      <li>Career coaching and job prep</li>
+    </ul>
+  </div>
+  <div class="programs">
+    <h2>Our Programs</h2>
+    <div class="progs-grid">
+      <div class="prog-card">
+        <h3>Interview Mastery</h3>
+        <p>Practical training and mock interviews to help you overcome interview anxiety and get real job offers.</p>
+        <button>More Info</button>
+      </div>
+      <div class="prog-card">
+        <h3>CV Writing</h3>
+        <p>Learn how to craft a strong CV that highlights your strengths and draws employers’ attention.</p>
+        <button>More Info</button>
+      </div>
+      <div class="prog-card">
+        <h3>Soft Skills for Fresh Grads</h3>
+        <p>Develop top communication, teamwork, and time management skills to launch your career successfully.</p>
+        <button>More Info</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <p>Contact: ahmedmustafa602@gmail.com</p>
+    <div class="socials">
+      <span>Instagram</span> | <span>LinkedIn</span> | <span>YouTube</span>
+    </div>
+    <p>© VriKa - All rights reserved</p>
+  </div>
+</body>
+</html>
